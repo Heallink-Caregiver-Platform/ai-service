@@ -1,0 +1,23 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+# Web Framework & API
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.1
+python-multipart==0.0.32
+python-dotenv==1.2.2
+
+# AI & Machine Learning
+transformers==4.41.0
+torch==2.13.0+cpu
+onnx==1.16.2
+onnxruntime==1.18.0
+optimum==2.1.0
+datasets==2.20.0
+scikit-learn==1.5.0
+numpy==1.26.4
+sentencepiece==0.2.0
+huggingface_hub==0.36.2
+
+# Utilities
+scipy==1.17.1
+pandas==3.0.3

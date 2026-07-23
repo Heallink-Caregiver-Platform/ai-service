@@ -1,0 +1,500 @@
+{"text": "Pasien dtg sndirian, loading agak lama.", "labels": [1, 1, 1], "age": 62, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien tidak hafal nama obat yang sedang dikonsumsi, dtg sndirian.", "labels": [1, 1, 0], "age": 57, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku jarang minum obat sesuai jadwal, klg tdk bisa menemani, pendengaran kurang jelas, perlu bicara keras.", "labels": [1, 1, 1], "age": 81, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, didampingi suami, tampak kesulitan fokus saat dijelaskan.", "labels": [1, 0, 1], "age": 68, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien didampingi suami, komunikasi kooperatif.", "labels": [0, 0, 0], "age": 84, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ada yang mengantar dari rumah.", "labels": [1, 1, 0], "age": 91, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien datang jalan kaki sendirian.", "labels": [0, 1, 0], "age": 79, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, suami ikut mendampingi saat periksa.", "labels": [1, 0, 0], "age": 59, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, dtg sendiri, perlu penjelasan diulang beberapa kali.", "labels": [1, 1, 1], "age": 90, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien sering kelewatan jam minum obat, dtg dgn suami/istri.", "labels": [1, 0, 0], "age": 68, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien srg ketuker minum obatnya, klg tdk bisa menemani.", "labels": [1, 1, 0], "age": 84, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien datang tanpa pendamping.", "labels": [0, 1, 0], "age": 80, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, didampingi suami.", "labels": [1, 0, 0], "age": 64, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien sering keliru waktu minum obat, dtg dngn cucu.", "labels": [1, 0, 0], "age": 84, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien anak-anaknya merantau semua.", "labels": [0, 1, 0], "age": 76, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang bersama anak perempuan, anamnesis berjalan lancar.", "labels": [1, 0, 0], "age": 66, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien datang didampingi anak, komunikasi krg lancar krn pendengaran.", "labels": [0, 0, 1], "age": 78, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ada keluarga yang menemani hari ini.", "labels": [0, 1, 0], "age": 58, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, ditemani anak pr.", "labels": [1, 0, 0], "age": 89, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien didampingi pengasuh, minta diulang trs penjelasannya.", "labels": [0, 0, 1], "age": 82, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien sering terlewat jadwal minum obat malam, datang sendiri ke Puskesmas, sering meminta perawat mengulang perkataan.", "labels": [1, 1, 1], "age": 78, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, dtg sendiri, sering meminta perawat mengulang perkataan.", "labels": [1, 1, 1], "age": 92, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien diantar tetangga, komunikasi krg lancar krn pendengaran.", "labels": [1, 0, 1], "age": 72, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien tdk ingat dosis obat, datang tanpa pendamping.", "labels": [1, 1, 0], "age": 81, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tidak hafal nama obat yang sedang dikonsumsi, datang jalan kaki sendirian.", "labels": [1, 1, 0], "age": 61, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ingat aturan pakai obat, berangkat sdr.", "labels": [1, 1, 0], "age": 89, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien tidak ingat aturan pakai obat, tidak ada yang mengantar dari rumah, komunikasi krg lancar krn pendengaran.", "labels": [1, 1, 1], "age": 90, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg tnpa pendamping, hrus dijelaskan pelan2.", "labels": [0, 1, 1], "age": 85, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg sendiri naik ojek.", "labels": [0, 1, 0], "age": 73, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien sering terlewat jadwal minum obat malam, datang tanpa pendamping, komunikasi krg lancar krn pendengaran.", "labels": [1, 1, 1], "age": 64, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien didampingi oleh kader puskesmas, perlu penjelasan diulang beberapa kali.", "labels": [0, 0, 1], "age": 87, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg sendiri.", "labels": [0, 1, 0], "age": 75, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien ga inget nama obatnya, datang jalan kaki sendirian.", "labels": [1, 1, 0], "age": 59, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg tdk diantar klg, hrus dijelaskan pelan2.", "labels": [0, 1, 1], "age": 87, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang didampingi anak, komunikasi aman.", "labels": [0, 0, 0], "age": 89, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa aturan pke obat, anak-anaknya merantau semua.", "labels": [1, 1, 0], "age": 64, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien kdg lupa minum obat, anak-anaknya merantau semua, perlu waktu ekstra untuk merespon pertanyaan.", "labels": [1, 1, 1], "age": 87, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien kdg lupa minum obat, dtg dngn cucu.", "labels": [1, 0, 0], "age": 63, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, dtg tdk diantar klg.", "labels": [1, 1, 0], "age": 55, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang bersama pasangan, tanya jawab kooperatif.", "labels": [0, 0, 0], "age": 92, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien didampingi suami, anamnesis berjalan lancar.", "labels": [0, 0, 0], "age": 70, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang didampingi anak, pasien memahami instruksi dengan baik.", "labels": [0, 0, 0], "age": 70, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar oleh pihak keluarga, pendengaran (-) harus diulang2.", "labels": [0, 0, 1], "age": 76, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tdk ingat dosis obat, dtg tdk diantar klg.", "labels": [1, 1, 0], "age": 61, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg dgn suami/istri, perlu penjelasan diulang beberapa kali.", "labels": [0, 0, 1], "age": 74, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien anak-anaknya merantau semua, tampak pikun ringan.", "labels": [0, 1, 1], "age": 56, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien mengaku keluarga sedang sibuk bekerja, respon lambat.", "labels": [0, 1, 1], "age": 82, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg sndirian.", "labels": [0, 1, 0], "age": 67, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien sering terlewat jadwal minum obat malam, mengaku keluarga sedang sibuk bekerja.", "labels": [1, 1, 0], "age": 67, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg dngn cucu, anamnesis berjalan lancar.", "labels": [0, 0, 0], "age": 74, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tnpa klg.", "labels": [0, 1, 0], "age": 67, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien klg tdk bisa menemani.", "labels": [0, 1, 0], "age": 91, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien berangkat sendiri naik angkutan umum.", "labels": [0, 1, 0], "age": 75, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien diantar oleh pihak keluarga, dapat menjelaskan keluhan dengan runut.", "labels": [0, 0, 0], "age": 73, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar oleh cucu, kurang fokus.", "labels": [1, 0, 1], "age": 69, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien lupa aturan pke obat, datang sendiri ke Puskesmas.", "labels": [1, 1, 0], "age": 91, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tdk ingat dosis obat, datang bersama pasangan.", "labels": [1, 0, 0], "age": 61, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tdk ada klg yg dampingi.", "labels": [0, 1, 0], "age": 90, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien ditemani anak pr, kdg ga nyambung klo ditanya.", "labels": [0, 0, 1], "age": 75, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar oleh pihak keluarga, kesadaran compos mentis, komunikasi baik.", "labels": [0, 0, 0], "age": 83, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien sering terlewat jadwal minum obat malam, dtg sendiri.", "labels": [1, 1, 0], "age": 88, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien kdg lupa minum obat, dtg sendiri.", "labels": [1, 1, 0], "age": 60, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien srg ketuker minum obatnya, datang sendiri ke Puskesmas.", "labels": [1, 1, 0], "age": 89, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien klg tdk bisa menemani, kdg ga nyambung klo ditanya.", "labels": [1, 1, 1], "age": 91, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien obat yg kmarin sisa byk, dtg tnpa pendamping.", "labels": [1, 1, 0], "age": 69, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg dgn suami/istri, bisa jwb pertanyaan dgn baik.", "labels": [0, 0, 0], "age": 65, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, dtg dgn suami/istri, hrus dijelaskan pelan2.", "labels": [1, 0, 1], "age": 91, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien klg tdk bisa menemani, perlu penjelasan diulang beberapa kali.", "labels": [0, 1, 1], "age": 75, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien bingung saat ditanya obat yang diminum, diantar oleh pihak keluarga, minta diulang trs penjelasannya.", "labels": [1, 0, 1], "age": 57, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien ngaku obat srg sisa krn lupa, datang bersama menantu.", "labels": [1, 0, 0], "age": 62, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien obat yg kmarin sisa byk, dtg dgn suami/istri, pendengaran (-) harus diulang2.", "labels": [1, 0, 1], "age": 65, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien pasien tidak tahu obat warna apa yang diminum pagi, tnpa klg.", "labels": [1, 1, 0], "age": 67, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi klg, kurang fokus.", "labels": [0, 0, 1], "age": 62, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg tdk diantar klg.", "labels": [0, 1, 0], "age": 76, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien suami ikut mendampingi saat periksa, komunikasi aman.", "labels": [0, 0, 0], "age": 84, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg tnpa pendamping.", "labels": [0, 1, 0], "age": 60, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, dtg sendiri, tampak pikun ringan.", "labels": [1, 1, 1], "age": 76, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien kdg lupa minum obat, diantar tetangga, sering meminta perawat mengulang perkataan.", "labels": [1, 0, 1], "age": 72, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien obat di rumah sering tersisa banyak, dtg dgn suami/istri.", "labels": [1, 0, 0], "age": 85, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg dngn cucu, KU baik.", "labels": [0, 0, 0], "age": 74, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak hafal nama obat yang sedang dikonsumsi, dtg diantar anak, kdg ga nyambung klo ditanya.", "labels": [1, 0, 1], "age": 77, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien tdk ada klg yg dampingi, sedikit kesulitan memahami instruksi.", "labels": [0, 1, 1], "age": 66, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien pasien datang sebatang kara.", "labels": [0, 1, 0], "age": 67, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg sendiri naik ojek, bicara agak pelan dan sulit mendengar.", "labels": [1, 1, 1], "age": 72, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien obat yg kmarin sisa byk, datang tanpa pendamping, respon lambat.", "labels": [1, 1, 1], "age": 85, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien ngaku obat srg sisa krn lupa, tnpa klg.", "labels": [1, 1, 0], "age": 74, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dianter kader, paham instruksi.", "labels": [0, 0, 0], "age": 69, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak hafal nama obat yang sedang dikonsumsi, datang bersama anak perempuan.", "labels": [1, 0, 0], "age": 74, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku sering lupa minum obat, diantar kerabat, tampak pikun ringan.", "labels": [1, 0, 1], "age": 71, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien diantar oleh tetangga, anamnesis berjalan lancar.", "labels": [0, 0, 0], "age": 92, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tinggal sendiri jadi periksa sendiri.", "labels": [0, 1, 0], "age": 59, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tdk ada klg yg dampingi, hrus dijelaskan pelan2.", "labels": [0, 1, 1], "age": 83, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang didampingi anak, kooperatif dan mengingat riwayat pengobatan.", "labels": [0, 0, 0], "age": 60, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien suami ikut mendampingi saat periksa, bisa jwb pertanyaan dgn baik.", "labels": [0, 0, 0], "age": 69, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, didampingi oleh kader puskesmas.", "labels": [1, 0, 0], "age": 57, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien klg tdk bisa menemani, minta diulang trs penjelasannya.", "labels": [0, 1, 1], "age": 92, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, dtg dngn cucu.", "labels": [1, 0, 0], "age": 61, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, didampingi suami.", "labels": [1, 0, 0], "age": 55, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi pengasuh, pendengaran (-) harus diulang2.", "labels": [0, 0, 1], "age": 86, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien mengaku jarang minum obat sesuai jadwal, tinggal sendiri jadi periksa sendiri, kdg ga nyambung klo ditanya.", "labels": [1, 1, 1], "age": 86, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien mengaku keluarga sedang sibuk bekerja.", "labels": [0, 1, 0], "age": 81, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa bawa buku kontrol, suami ikut mendampingi saat periksa.", "labels": [1, 0, 0], "age": 63, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tdk ingat dosis obat, dtg diantar anak.", "labels": [1, 0, 0], "age": 83, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, diantar oleh tetangga, respon lambat.", "labels": [1, 0, 1], "age": 79, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg bsama klg, pendengaran kurang jelas, perlu bicara keras.", "labels": [0, 0, 1], "age": 76, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien suami ikut mendampingi saat periksa, pendengaran (-) harus diulang2.", "labels": [0, 0, 1], "age": 81, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg dgn suami/istri, pasien kooperatif.", "labels": [0, 0, 0], "age": 80, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ada keluarga yang menemani hari ini, sedikit kesulitan memahami instruksi.", "labels": [1, 1, 1], "age": 89, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, tinggal sendiri jadi periksa sendiri.", "labels": [1, 1, 0], "age": 61, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien mengaku jarang minum obat sesuai jadwal, berangkat sendiri naik angkutan umum, tampak pikun ringan.", "labels": [1, 1, 1], "age": 77, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tdk ingat dosis obat, suami ikut mendampingi saat periksa, minta diulang trs penjelasannya.", "labels": [1, 0, 1], "age": 79, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien diantar oleh cucu, komunikasi harus dilakukan perlahan dan jelas.", "labels": [0, 0, 1], "age": 55, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien tinggal sendiri jadi periksa sendiri, pasien agak budeg.", "labels": [0, 1, 1], "age": 92, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tinggal sendiri jadi periksa sendiri, minta diulang trs penjelasannya.", "labels": [0, 1, 1], "age": 85, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, diantar oleh pihak keluarga.", "labels": [1, 0, 0], "age": 86, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang bersama menantu, komunikasi lancar.", "labels": [0, 0, 0], "age": 71, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien tidak tahu obat warna apa yang diminum pagi, dtg diantar anak.", "labels": [1, 0, 0], "age": 74, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg diantar anak, tidak ada catatan khusus.", "labels": [0, 0, 0], "age": 71, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg dgn suami/istri, komunikasi aman.", "labels": [1, 0, 0], "age": 84, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, anak-anaknya merantau semua, kurang fokus.", "labels": [1, 1, 1], "age": 78, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien tnpa klg, perlu penjelasan diulang beberapa kali.", "labels": [1, 1, 1], "age": 78, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, didampingi pengasuh.", "labels": [1, 0, 0], "age": 84, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg sndirian, pendengaran kurang jelas, perlu bicara keras.", "labels": [0, 1, 1], "age": 62, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien suami ikut mendampingi saat periksa, komunikasi harus dilakukan perlahan dan jelas.", "labels": [0, 0, 1], "age": 81, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien obat yg kmarin sisa byk, dtg tdk diantar klg.", "labels": [1, 1, 0], "age": 68, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang bersama menantu, tny jwb lancar.", "labels": [0, 0, 0], "age": 89, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien sering terlewat jadwal minum obat malam, diantar oleh pihak keluarga.", "labels": [1, 0, 0], "age": 60, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien srg ketuker minum obatnya, datang bersama anak perempuan.", "labels": [1, 0, 0], "age": 63, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien bingung saat ditanya obat yang diminum, pasien datang sebatang kara.", "labels": [1, 1, 0], "age": 69, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku sering lupa minum obat, dtg tdk diantar klg.", "labels": [1, 1, 0], "age": 89, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien kdg lupa minum obat, ditemani anak pr, perlu penjelasan diulang beberapa kali.", "labels": [1, 0, 1], "age": 70, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien datang didampingi anak, komunikasi lancar.", "labels": [0, 0, 0], "age": 57, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg bsama klg, perlu penjelasan diulang beberapa kali.", "labels": [0, 0, 1], "age": 85, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien pasien ga inget nama obatnya, dtg diantar anak, tampak pikun ringan.", "labels": [1, 0, 1], "age": 75, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien sering terlewat jadwal minum obat malam, dtg bsama klg, sedikit kesulitan memahami instruksi.", "labels": [1, 0, 1], "age": 90, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien sering kelewatan jam minum obat, tidak ada keluarga yang menemani hari ini, perlu penjelasan diulang beberapa kali.", "labels": [1, 1, 1], "age": 75, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, pasien dtg sdr.", "labels": [1, 1, 0], "age": 60, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar kerabat, komunikasi lancar.", "labels": [0, 0, 0], "age": 90, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien obat yg kmarin sisa byk, diantar tetangga.", "labels": [1, 0, 0], "age": 73, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, dianter kader.", "labels": [1, 0, 0], "age": 69, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi suami, komunikasi aman.", "labels": [0, 0, 0], "age": 69, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, didampingi pengasuh.", "labels": [1, 0, 0], "age": 56, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ingat aturan pakai obat, pasien datang sebatang kara.", "labels": [1, 1, 0], "age": 76, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, pasien datang sebatang kara, tampak pikun ringan.", "labels": [1, 1, 1], "age": 78, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tdk ingat dosis obat, diantar kerabat.", "labels": [1, 0, 0], "age": 58, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien obat yg kmarin sisa byk, pasien dtg sdr.", "labels": [1, 1, 0], "age": 72, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak hafal nama obat yang sedang dikonsumsi, didampingi pengasuh.", "labels": [1, 0, 0], "age": 86, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien kdg lupa minum obat, didampingi oleh kader puskesmas, kdg ga nyambung klo ditanya.", "labels": [1, 0, 1], "age": 63, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, diantar kerabat.", "labels": [1, 0, 0], "age": 69, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, klg tdk bisa menemani.", "labels": [1, 1, 0], "age": 56, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tidak ingat aturan pakai obat, dtg tnpa pendamping.", "labels": [1, 1, 0], "age": 60, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien lupa aturan pke obat, datang bersama menantu.", "labels": [1, 0, 0], "age": 74, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien diantar oleh tetangga, pendengaran kurang jelas, perlu bicara keras.", "labels": [0, 0, 1], "age": 88, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien dtg sdr.", "labels": [0, 1, 0], "age": 86, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tdk ingat dosis obat, didampingi pengasuh.", "labels": [1, 0, 0], "age": 75, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien datang tanpa pendamping, tampak ada penurunan daya ingat ringan.", "labels": [0, 1, 1], "age": 92, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg dgn suami/istri, kdg ga nyambung klo ditanya.", "labels": [0, 0, 1], "age": 59, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien tidak ada keluarga yang menemani hari ini, pasien tampak bingung dengan penjelasan.", "labels": [1, 1, 1], "age": 87, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien ngaku obat srg sisa krn lupa, datang tanpa pendamping.", "labels": [1, 1, 0], "age": 78, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien obat yg kmarin sisa byk, tnpa klg.", "labels": [1, 1, 0], "age": 76, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg tnpa pendamping, pendengaran (-) harus diulang2.", "labels": [0, 1, 1], "age": 76, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi oleh kader puskesmas, tanya jawab kooperatif.", "labels": [0, 0, 0], "age": 60, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ingat aturan pakai obat, didampingi pengasuh.", "labels": [1, 0, 0], "age": 76, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg diantar anak, mandiri tdk ada kendala.", "labels": [0, 0, 0], "age": 61, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien ngaku obat srg sisa krn lupa, didampingi oleh kader puskesmas.", "labels": [1, 0, 0], "age": 63, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien datang jalan kaki sendirian, respon lambat.", "labels": [1, 1, 1], "age": 83, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku jarang minum obat sesuai jadwal, datang jalan kaki sendirian.", "labels": [1, 1, 0], "age": 83, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien sering keliru waktu minum obat, ditemani anak pr.", "labels": [1, 0, 0], "age": 63, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku sering lupa minum obat, diantar kerabat.", "labels": [1, 0, 0], "age": 60, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien obat di rumah sering tersisa banyak, datang sendiri ke Puskesmas.", "labels": [1, 1, 0], "age": 58, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar oleh tetangga, komunikasi krg lancar krn pendengaran.", "labels": [0, 0, 1], "age": 75, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang didampingi anak, kesadaran compos mentis, komunikasi baik.", "labels": [0, 0, 0], "age": 63, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang bersama menantu, dapat menjelaskan keluhan dengan runut.", "labels": [0, 0, 0], "age": 68, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien bingung saat ditanya obat yang diminum, didampingi pengasuh, tampak pikun ringan.", "labels": [1, 0, 1], "age": 86, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, tidak ada keluarga yang menemani hari ini.", "labels": [1, 1, 0], "age": 77, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar tetangga, pasien agak budeg.", "labels": [0, 0, 1], "age": 89, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien obat yg kmarin sisa byk, mengaku keluarga sedang sibuk bekerja.", "labels": [1, 1, 0], "age": 78, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien berangkat sdr.", "labels": [0, 1, 0], "age": 76, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg bsama klg, merespon agak lambat saat ditanya.", "labels": [0, 0, 1], "age": 85, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa bawa buku kontrol, anak-anaknya merantau semua.", "labels": [1, 1, 0], "age": 79, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg sendiri, perlu waktu ekstra untuk merespon pertanyaan.", "labels": [0, 1, 1], "age": 82, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ingat aturan pakai obat, tidak ada yang mengantar dari rumah.", "labels": [1, 1, 0], "age": 56, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tdk ingat dosis obat, dtg tdk diantar klg, perlu penjelasan diulang beberapa kali.", "labels": [1, 1, 1], "age": 78, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien mengaku keluarga sedang sibuk bekerja, pasien tampak bingung dengan penjelasan.", "labels": [0, 1, 1], "age": 91, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg bsama klg, tampak pikun ringan.", "labels": [0, 0, 1], "age": 86, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien tidak ingat aturan pakai obat, dtg bsama klg, pendengaran (-) harus diulang2.", "labels": [1, 0, 1], "age": 73, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien didampingi klg, komunikasi aman.", "labels": [0, 0, 0], "age": 83, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien sering kelewatan jam minum obat, datang sendiri ke Puskesmas, respon lambat.", "labels": [1, 1, 1], "age": 87, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ada keluarga yang menemani hari ini, pendengaran (-) harus diulang2.", "labels": [0, 1, 1], "age": 78, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien sering terlewat jadwal minum obat malam, diantar oleh cucu, minta diulang trs penjelasannya.", "labels": [1, 0, 1], "age": 85, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien bingung saat ditanya obat yang diminum, tinggal sendiri jadi periksa sendiri, perlu waktu ekstra untuk merespon pertanyaan.", "labels": [1, 1, 1], "age": 63, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg dngn cucu, kurang fokus.", "labels": [0, 0, 1], "age": 67, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien didampingi suami, respon lambat.", "labels": [0, 0, 1], "age": 65, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien srg ketuker minum obatnya, suami ikut mendampingi saat periksa.", "labels": [1, 0, 0], "age": 57, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, diantar oleh tetangga.", "labels": [1, 0, 0], "age": 75, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien obat di rumah sering tersisa banyak, diantar oleh tetangga, tampak ada penurunan daya ingat ringan.", "labels": [1, 0, 1], "age": 87, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg diantar anak, KU baik.", "labels": [0, 0, 0], "age": 79, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi pengasuh, pasien kooperatif.", "labels": [0, 0, 0], "age": 67, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien srg ketuker minum obatnya, dtg tdk diantar klg.", "labels": [1, 1, 0], "age": 56, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi klg, tdk ada keluhan sosial.", "labels": [0, 0, 0], "age": 73, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien tidak tahu obat warna apa yang diminum pagi, tidak ada keluarga yang menemani hari ini, hrus dijelaskan pelan2.", "labels": [1, 1, 1], "age": 78, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien sering keliru waktu minum obat, dtg tnpa pendamping, perlu waktu ekstra untuk merespon pertanyaan.", "labels": [1, 1, 1], "age": 90, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien ditemani anak pr, tampak kesulitan fokus saat dijelaskan.", "labels": [0, 0, 1], "age": 90, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa bawa buku kontrol, diantar oleh tetangga.", "labels": [1, 0, 0], "age": 63, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien tidak tahu obat warna apa yang diminum pagi, dianter kader, hrs ngomong keras.", "labels": [1, 0, 1], "age": 75, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tnpa klg, kurang fokus.", "labels": [0, 1, 1], "age": 92, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa aturan pke obat, didampingi suami.", "labels": [1, 0, 0], "age": 92, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien mengaku keluarga sedang sibuk bekerja, hrus dijelaskan pelan2.", "labels": [0, 1, 1], "age": 79, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien diantar tetangga, CM, respon baik.", "labels": [0, 0, 0], "age": 58, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, anak-anaknya merantau semua.", "labels": [1, 1, 0], "age": 79, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien pasien datang sebatang kara, tampak ada penurunan daya ingat ringan.", "labels": [0, 1, 1], "age": 89, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dianter kader, tampak kesulitan fokus saat dijelaskan.", "labels": [0, 0, 1], "age": 72, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien sering kelewatan jam minum obat, mengaku keluarga sedang sibuk bekerja.", "labels": [1, 1, 0], "age": 88, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien datang bersama pasangan, kooperatif dan mengingat riwayat pengobatan.", "labels": [0, 0, 0], "age": 85, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien mengaku jarang minum obat sesuai jadwal, klg tdk bisa menemani.", "labels": [1, 1, 0], "age": 91, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien tidak tahu obat warna apa yang diminum pagi, datang bersama pasangan.", "labels": [1, 0, 0], "age": 66, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien suami ikut mendampingi saat periksa, sedikit kesulitan memahami instruksi.", "labels": [0, 0, 1], "age": 89, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien sering terlewat jadwal minum obat malam, tinggal sendiri jadi periksa sendiri, merespon agak lambat saat ditanya.", "labels": [1, 1, 1], "age": 76, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg diantar anak, kooperatif dan mengingat riwayat pengobatan.", "labels": [0, 0, 0], "age": 66, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien obat di rumah sering tersisa banyak, datang didampingi anak, sering meminta perawat mengulang perkataan.", "labels": [1, 0, 1], "age": 80, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien datang didampingi anak, komunikasi harus dilakukan perlahan dan jelas.", "labels": [0, 0, 1], "age": 83, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa bawa buku kontrol, tinggal sendiri jadi periksa sendiri.", "labels": [1, 1, 0], "age": 70, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien bingung saat ditanya obat yang diminum, diantar tetangga.", "labels": [1, 0, 0], "age": 62, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi suami, kooperatif dan mengingat riwayat pengobatan.", "labels": [0, 0, 0], "age": 89, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien berangkat sdr, merespon agak lambat saat ditanya.", "labels": [0, 1, 1], "age": 87, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien bingung saat ditanya obat yang diminum, tdk ada klg yg dampingi, respon lambat.", "labels": [1, 1, 1], "age": 92, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, datang didampingi anak.", "labels": [1, 0, 0], "age": 58, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, diantar oleh cucu.", "labels": [1, 0, 0], "age": 68, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien klg tdk bisa menemani, pasien agak budeg.", "labels": [0, 1, 1], "age": 85, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg dngn cucu, komunikasi harus dilakukan perlahan dan jelas.", "labels": [0, 0, 1], "age": 83, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar kerabat, komunikasi aman.", "labels": [0, 0, 0], "age": 55, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien sering keliru waktu minum obat, datang bersama pasangan.", "labels": [1, 0, 0], "age": 79, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tidak ingat aturan pakai obat, datang bersama menantu, hrus dijelaskan pelan2.", "labels": [1, 0, 1], "age": 81, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, pasien datang sebatang kara.", "labels": [1, 1, 0], "age": 58, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien srg ketuker minum obatnya, didampingi suami.", "labels": [1, 0, 0], "age": 87, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien klg tdk bisa menemani, tampak kesulitan fokus saat dijelaskan.", "labels": [0, 1, 1], "age": 75, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar kerabat, tampak kesulitan fokus saat dijelaskan.", "labels": [0, 0, 1], "age": 90, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar kerabat, tampak ada penurunan daya ingat ringan.", "labels": [0, 0, 1], "age": 77, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tdk hafal dosis, pasien datang sebatang kara.", "labels": [1, 1, 0], "age": 79, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien obat di rumah sering tersisa banyak, suami ikut mendampingi saat periksa.", "labels": [1, 0, 0], "age": 58, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg diantar anak, bicara agak pelan dan sulit mendengar.", "labels": [0, 0, 1], "age": 92, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar tetangga, mandiri tdk ada kendala.", "labels": [0, 0, 0], "age": 68, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien tdk ingat dosis obat, dtg sndirian.", "labels": [1, 1, 0], "age": 68, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien diantar oleh pihak keluarga, kondisi umum baik.", "labels": [0, 0, 0], "age": 75, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang bersama anak perempuan, KU baik.", "labels": [0, 0, 0], "age": 71, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg bsama klg, pasien memahami instruksi dengan baik.", "labels": [0, 0, 0], "age": 71, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang bersama pasangan, paham instruksi.", "labels": [0, 0, 0], "age": 58, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa bawa buku kontrol, dtg bsama klg.", "labels": [1, 0, 0], "age": 63, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg sendiri naik ojek, kdg ga nyambung klo ditanya.", "labels": [0, 1, 1], "age": 78, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien tidak tahu obat warna apa yang diminum pagi, datang sendiri ke Puskesmas, pendengaran (-) harus diulang2.", "labels": [1, 1, 1], "age": 90, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien bingung saat ditanya obat yang diminum, diantar oleh pihak keluarga, hrs ngomong keras.", "labels": [1, 0, 1], "age": 82, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, dtg bsama klg.", "labels": [1, 0, 0], "age": 71, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku sering lupa minum obat, berangkat sendiri naik angkutan umum.", "labels": [1, 1, 0], "age": 57, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien srg ketuker minum obatnya, diantar tetangga, perlu penjelasan diulang beberapa kali.", "labels": [1, 0, 1], "age": 88, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg diantar anak, merespon agak lambat saat ditanya.", "labels": [0, 0, 1], "age": 72, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien tinggal sendiri jadi periksa sendiri, sering meminta perawat mengulang perkataan.", "labels": [0, 1, 1], "age": 92, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar oleh tetangga, kooperatif dan mengingat riwayat pengobatan.", "labels": [0, 0, 0], "age": 91, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ingat aturan pakai obat, dtg diantar anak.", "labels": [1, 0, 0], "age": 87, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien diantar oleh pihak keluarga, pasien agak budeg.", "labels": [1, 0, 1], "age": 80, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, dtg sendiri.", "labels": [1, 1, 0], "age": 59, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, mengaku keluarga sedang sibuk bekerja, pasien tampak bingung dengan penjelasan.", "labels": [1, 1, 1], "age": 78, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, dtg sndirian, tampak pikun ringan.", "labels": [1, 1, 1], "age": 82, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg dngn cucu, pasien mandiri dan aktif bertanya.", "labels": [1, 0, 0], "age": 75, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien suami ikut mendampingi saat periksa, perlu penjelasan diulang beberapa kali.", "labels": [0, 0, 1], "age": 91, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, tidak ada yang mengantar dari rumah.", "labels": [1, 1, 0], "age": 65, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, dtg diantar anak.", "labels": [1, 0, 0], "age": 86, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien didampingi suami, perlu waktu ekstra untuk merespon pertanyaan.", "labels": [1, 0, 1], "age": 79, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tdk hafal dosis, dtg sendiri naik ojek.", "labels": [1, 1, 0], "age": 67, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dianter kader, kdg ga nyambung klo ditanya.", "labels": [1, 0, 1], "age": 91, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien datang bersama anak perempuan, tny jwb lancar.", "labels": [0, 0, 0], "age": 66, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar oleh tetangga, dapat menjelaskan keluhan dengan runut.", "labels": [1, 0, 0], "age": 73, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tdk ingat dosis obat, tnpa klg.", "labels": [1, 1, 0], "age": 70, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien diantar kerabat, komunikasi harus dilakukan perlahan dan jelas.", "labels": [0, 0, 1], "age": 85, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien obat yg kmarin sisa byk, didampingi klg, tampak pikun ringan.", "labels": [1, 0, 1], "age": 89, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg diantar anak, paham instruksi.", "labels": [0, 0, 0], "age": 57, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien srg ketuker minum obatnya, pasien dtg sdr.", "labels": [1, 1, 0], "age": 61, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tidak ingat aturan pakai obat, mengaku keluarga sedang sibuk bekerja.", "labels": [1, 1, 0], "age": 64, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, dtg sendiri naik ojek.", "labels": [1, 1, 0], "age": 64, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien obat di rumah sering tersisa banyak, ditemani anak pr.", "labels": [1, 0, 0], "age": 56, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, didampingi oleh kader puskesmas.", "labels": [1, 0, 0], "age": 66, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien datang bersama anak perempuan, loading agak lama.", "labels": [0, 0, 1], "age": 66, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien pasien dtg sdr, kdg ga nyambung klo ditanya.", "labels": [1, 1, 1], "age": 79, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien sering kelewatan jam minum obat, tdk ada klg yg dampingi.", "labels": [1, 1, 0], "age": 66, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien dtg bsama klg, dapat menjelaskan keluhan dengan runut.", "labels": [0, 0, 0], "age": 75, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien mengaku jarang minum obat sesuai jadwal, dtg tdk diantar klg.", "labels": [1, 1, 0], "age": 92, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien dtg bsama klg, komunikasi kooperatif.", "labels": [0, 0, 0], "age": 66, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa aturan pke obat, dtg sendiri naik ojek.", "labels": [1, 1, 0], "age": 55, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien diantar oleh cucu, sering meminta perawat mengulang perkataan.", "labels": [0, 0, 1], "age": 81, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg sendiri naik ojek, sedikit kesulitan memahami instruksi.", "labels": [1, 1, 1], "age": 73, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien diantar oleh pihak keluarga, tampak kesulitan fokus saat dijelaskan.", "labels": [0, 0, 1], "age": 83, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, pasien dtg sdr, kurang nyambung saat diajak bicara.", "labels": [1, 1, 1], "age": 82, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, pasien datang sebatang kara.", "labels": [1, 1, 0], "age": 61, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang bersama anak perempuan, perlu waktu ekstra untuk merespon pertanyaan.", "labels": [0, 0, 1], "age": 77, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien mengaku jarang minum obat sesuai jadwal, berangkat sdr.", "labels": [1, 1, 0], "age": 58, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien anak-anaknya merantau semua, minta diulang trs penjelasannya.", "labels": [0, 1, 1], "age": 74, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien sering terlewat jadwal minum obat malam, dtg tdk diantar klg.", "labels": [1, 1, 0], "age": 85, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak hafal nama obat yang sedang dikonsumsi, diantar oleh tetangga.", "labels": [1, 0, 0], "age": 59, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien diantar oleh tetangga, bisa jwb pertanyaan dgn baik.", "labels": [0, 0, 0], "age": 81, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa aturan pke obat, tidak ada keluarga yang menemani hari ini, tampak pikun ringan.", "labels": [1, 1, 1], "age": 79, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi pengasuh, tanya jawab kooperatif.", "labels": [0, 0, 0], "age": 73, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien obat di rumah sering tersisa banyak, diantar tetangga, sering meminta perawat mengulang perkataan.", "labels": [1, 0, 1], "age": 88, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, dtg diantar anak, respon lambat.", "labels": [1, 0, 1], "age": 86, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tidak ada keluarga yang menemani hari ini, perlu penjelasan diulang beberapa kali.", "labels": [0, 1, 1], "age": 81, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, diantar oleh cucu, hrs ngomong keras.", "labels": [1, 0, 1], "age": 82, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien lupa aturan pke obat, diantar oleh cucu.", "labels": [1, 0, 0], "age": 68, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tidak ingat aturan pakai obat, diantar kerabat.", "labels": [1, 0, 0], "age": 74, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, tdk ada klg yg dampingi, kurang nyambung saat diajak bicara.", "labels": [1, 1, 1], "age": 62, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien berangkat sendiri naik angkutan umum, kurang nyambung saat diajak bicara.", "labels": [0, 1, 1], "age": 59, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien datang didampingi anak, bicara agak pelan dan sulit mendengar.", "labels": [0, 0, 1], "age": 61, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, dtg sndirian.", "labels": [1, 1, 0], "age": 70, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ingat aturan pakai obat, pasien dtg sdr, hrs ngomong keras.", "labels": [1, 1, 1], "age": 81, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tdk ingat dosis obat, datang didampingi anak, tampak ada penurunan daya ingat ringan.", "labels": [1, 0, 1], "age": 84, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar tetangga, tanya jawab kooperatif.", "labels": [0, 0, 0], "age": 91, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien obat di rumah sering tersisa banyak, dtg dngn cucu, pendengaran (-) harus diulang2.", "labels": [1, 0, 1], "age": 89, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien datang bersama menantu, tanya jawab kooperatif.", "labels": [1, 0, 0], "age": 55, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien didampingi klg, tny jwb lancar.", "labels": [0, 0, 0], "age": 57, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dianter kader, bisa jwb pertanyaan dgn baik.", "labels": [0, 0, 0], "age": 60, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar oleh cucu, anamnesis berjalan lancar.", "labels": [0, 0, 0], "age": 80, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien sering keliru waktu minum obat, dtg sndirian, merespon agak lambat saat ditanya.", "labels": [1, 1, 1], "age": 92, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien obat yg kmarin sisa byk, tinggal sendiri jadi periksa sendiri.", "labels": [1, 1, 0], "age": 83, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien dtg tdk diantar klg, tampak kesulitan fokus saat dijelaskan.", "labels": [0, 1, 1], "age": 57, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien berangkat sdr, kdg ga nyambung klo ditanya.", "labels": [0, 1, 1], "age": 74, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, tidak ada yang mengantar dari rumah.", "labels": [1, 1, 0], "age": 70, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg dgn suami/istri, paham instruksi.", "labels": [0, 0, 0], "age": 65, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien datang sebatang kara, tampak pikun ringan.", "labels": [0, 1, 1], "age": 66, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien diantar oleh cucu, kesadaran compos mentis, komunikasi baik.", "labels": [0, 0, 0], "age": 70, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa aturan pke obat, dtg sndirian.", "labels": [1, 1, 0], "age": 79, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dianter kader, pasien agak budeg.", "labels": [0, 0, 1], "age": 79, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang bersama menantu, sering meminta perawat mengulang perkataan.", "labels": [0, 0, 1], "age": 85, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar oleh pihak keluarga, bisa jwb pertanyaan dgn baik.", "labels": [0, 0, 0], "age": 72, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien srg ketuker minum obatnya, dtg sendiri.", "labels": [1, 1, 0], "age": 79, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dianter kader, pasien kooperatif.", "labels": [1, 0, 0], "age": 77, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien obat di rumah sering tersisa banyak, datang sendiri ke Puskesmas, bicara agak pelan dan sulit mendengar.", "labels": [1, 1, 1], "age": 89, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg diantar anak, pendengaran kurang jelas, perlu bicara keras.", "labels": [1, 0, 1], "age": 76, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, diantar oleh cucu, minta diulang trs penjelasannya.", "labels": [1, 0, 1], "age": 92, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien diantar kerabat, pasien kooperatif.", "labels": [1, 0, 0], "age": 80, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg tdk diantar klg, respon lambat.", "labels": [0, 1, 1], "age": 75, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien mengaku sering lupa minum obat, pasien dtg sdr, respon lambat.", "labels": [1, 1, 1], "age": 66, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa aturan pke obat, pasien dtg sdr.", "labels": [1, 1, 0], "age": 57, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien sering terlewat jadwal minum obat malam, didampingi oleh kader puskesmas.", "labels": [1, 0, 0], "age": 61, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku sering lupa minum obat, datang tanpa pendamping, loading agak lama.", "labels": [1, 1, 1], "age": 68, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien datang bersama menantu, pasien kooperatif.", "labels": [0, 0, 0], "age": 65, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, didampingi pengasuh, kurang nyambung saat diajak bicara.", "labels": [1, 0, 1], "age": 91, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa aturan pke obat, didampingi oleh kader puskesmas.", "labels": [1, 0, 0], "age": 76, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tdk hafal dosis, dtg sndirian.", "labels": [1, 1, 0], "age": 82, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien srg ketuker minum obatnya, dtg sndirian.", "labels": [1, 1, 0], "age": 89, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien dtg tnpa pendamping, minta diulang trs penjelasannya.", "labels": [1, 1, 1], "age": 68, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien bingung saat ditanya obat yang diminum, mengaku keluarga sedang sibuk bekerja.", "labels": [1, 1, 0], "age": 71, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien diantar oleh pihak keluarga, komunikasi aman.", "labels": [0, 0, 0], "age": 60, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar tetangga, bisa jwb pertanyaan dgn baik.", "labels": [0, 0, 0], "age": 58, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi oleh kader puskesmas, pasien memahami instruksi dengan baik.", "labels": [0, 0, 0], "age": 91, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien diantar oleh tetangga, mandiri tdk ada kendala.", "labels": [1, 0, 0], "age": 68, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien pasien ga inget nama obatnya, dtg tnpa pendamping.", "labels": [1, 1, 0], "age": 71, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tnpa klg, loading agak lama.", "labels": [1, 1, 1], "age": 90, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien diantar kerabat, kurang fokus.", "labels": [0, 0, 1], "age": 91, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi suami, tdk ada keluhan sosial.", "labels": [0, 0, 0], "age": 86, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien sering kelewatan jam minum obat, anak-anaknya merantau semua.", "labels": [1, 1, 0], "age": 57, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg diantar anak, kesadaran compos mentis, komunikasi baik.", "labels": [1, 0, 0], "age": 61, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien diantar tetangga, komunikasi kooperatif.", "labels": [1, 0, 0], "age": 81, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien bingung saat ditanya obat yang diminum, ditemani anak pr.", "labels": [1, 0, 0], "age": 58, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tdk hafal dosis, diantar oleh cucu, pasien agak budeg.", "labels": [1, 0, 1], "age": 92, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien datang sendiri ke Puskesmas, pendengaran kurang jelas, perlu bicara keras.", "labels": [0, 1, 1], "age": 68, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien suami ikut mendampingi saat periksa, pasien agak budeg.", "labels": [1, 0, 1], "age": 66, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien ngaku obat srg sisa krn lupa, dtg tnpa pendamping, bicara agak pelan dan sulit mendengar.", "labels": [1, 1, 1], "age": 77, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien didampingi suami, dapat menjelaskan keluhan dengan runut.", "labels": [0, 0, 0], "age": 87, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, anak-anaknya merantau semua.", "labels": [1, 1, 0], "age": 61, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien ngaku obat srg sisa krn lupa, dtg tnpa pendamping.", "labels": [1, 1, 0], "age": 74, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien diantar kerabat, tdk ada keluhan sosial.", "labels": [0, 0, 0], "age": 63, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg diantar anak, pasien mandiri dan aktif bertanya.", "labels": [0, 0, 0], "age": 79, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi pengasuh, komunikasi aman.", "labels": [0, 0, 0], "age": 89, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien obat di rumah sering tersisa banyak, didampingi pengasuh.", "labels": [1, 0, 0], "age": 66, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien sering keliru waktu minum obat, diantar tetangga, kurang fokus.", "labels": [1, 0, 1], "age": 81, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien sering keliru waktu minum obat, dtg dgn suami/istri, loading agak lama.", "labels": [1, 0, 1], "age": 92, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien srg ketuker minum obatnya, dtg bsama klg.", "labels": [1, 0, 0], "age": 58, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku jarang minum obat sesuai jadwal, diantar tetangga.", "labels": [1, 0, 0], "age": 75, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien tdk hafal dosis, dtg tdk diantar klg, sedikit kesulitan memahami instruksi.", "labels": [1, 1, 1], "age": 88, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien tidak tahu obat warna apa yang diminum pagi, dtg bsama klg.", "labels": [1, 0, 0], "age": 79, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien dtg sendiri naik ojek, merespon agak lambat saat ditanya.", "labels": [0, 1, 1], "age": 88, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien bingung saat ditanya obat yang diminum, datang bersama anak perempuan.", "labels": [1, 0, 0], "age": 65, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, dtg dgn suami/istri.", "labels": [1, 0, 0], "age": 56, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien sering keliru waktu minum obat, datang didampingi anak.", "labels": [1, 0, 0], "age": 71, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar tetangga, anamnesis berjalan lancar.", "labels": [0, 0, 0], "age": 58, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien ditemani anak pr, kesadaran compos mentis, komunikasi baik.", "labels": [0, 0, 0], "age": 68, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien ditemani anak pr, tanya jawab kooperatif.", "labels": [0, 0, 0], "age": 62, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak hafal nama obat yang sedang dikonsumsi, diantar tetangga, bicara agak pelan dan sulit mendengar.", "labels": [1, 0, 1], "age": 77, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien bingung saat ditanya obat yang diminum, berangkat sendiri naik angkutan umum, hrus dijelaskan pelan2.", "labels": [1, 1, 1], "age": 75, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, dtg dgn suami/istri.", "labels": [1, 0, 0], "age": 72, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien berangkat sendiri naik angkutan umum, pendengaran (-) harus diulang2.", "labels": [0, 1, 1], "age": 84, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar tetangga, tny jwb lancar.", "labels": [0, 0, 0], "age": 58, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien diantar oleh tetangga, pasien kooperatif.", "labels": [0, 0, 0], "age": 66, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg sendiri, minta diulang trs penjelasannya.", "labels": [0, 1, 1], "age": 86, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg diantar anak, pendengaran (-) harus diulang2.", "labels": [0, 0, 1], "age": 88, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien sering kelewatan jam minum obat, dtg diantar anak, kurang nyambung saat diajak bicara.", "labels": [1, 0, 1], "age": 87, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar oleh cucu, tny jwb lancar.", "labels": [0, 0, 0], "age": 58, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang bersama menantu, kondisi umum baik.", "labels": [0, 0, 0], "age": 83, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg diantar anak, komunikasi kooperatif.", "labels": [0, 0, 0], "age": 74, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi suami, pasien kooperatif.", "labels": [0, 0, 0], "age": 58, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien sering terlewat jadwal minum obat malam, didampingi klg.", "labels": [1, 0, 0], "age": 78, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien diantar tetangga, pendengaran (-) harus diulang2.", "labels": [0, 0, 1], "age": 73, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg tnpa pendamping, merespon agak lambat saat ditanya.", "labels": [0, 1, 1], "age": 81, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien pasien dtg sdr, hrus dijelaskan pelan2.", "labels": [0, 1, 1], "age": 76, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien ditemani anak pr, komunikasi aman.", "labels": [0, 0, 0], "age": 84, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg diantar anak, tny jwb lancar.", "labels": [0, 0, 0], "age": 81, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien ngaku obat srg sisa krn lupa, didampingi pengasuh.", "labels": [1, 0, 0], "age": 75, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg dngn cucu, loading agak lama.", "labels": [0, 0, 1], "age": 77, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak hafal nama obat yang sedang dikonsumsi, suami ikut mendampingi saat periksa.", "labels": [1, 0, 0], "age": 55, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien pasien tidak tahu obat warna apa yang diminum pagi, datang bersama anak perempuan.", "labels": [1, 0, 0], "age": 65, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien didampingi pengasuh, komunikasi lancar.", "labels": [0, 0, 0], "age": 69, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg sndirian, kurang nyambung saat diajak bicara.", "labels": [0, 1, 1], "age": 79, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi klg, bisa jwb pertanyaan dgn baik.", "labels": [0, 0, 0], "age": 67, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tdk ingat dosis obat, didampingi oleh kader puskesmas.", "labels": [1, 0, 0], "age": 89, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien kdg lupa minum obat, anak-anaknya merantau semua.", "labels": [1, 1, 0], "age": 59, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tdk ingat dosis obat, pasien datang sebatang kara, perlu waktu ekstra untuk merespon pertanyaan.", "labels": [1, 1, 1], "age": 90, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dianter kader, komunikasi aman.", "labels": [0, 0, 0], "age": 58, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tdk ada klg yg dampingi, hrs ngomong keras.", "labels": [0, 1, 1], "age": 77, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak hafal nama obat yang sedang dikonsumsi, dtg sendiri, tampak ada penurunan daya ingat ringan.", "labels": [1, 1, 1], "age": 65, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien datang didampingi anak, tidak ada catatan khusus.", "labels": [0, 0, 0], "age": 68, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tinggal sendiri jadi periksa sendiri, hrs ngomong keras.", "labels": [0, 1, 1], "age": 75, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien datang bersama anak perempuan, perlu penjelasan diulang beberapa kali.", "labels": [0, 0, 1], "age": 78, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ingat aturan pakai obat, datang jalan kaki sendirian.", "labels": [1, 1, 0], "age": 61, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien diantar kerabat, kooperatif dan mengingat riwayat pengobatan.", "labels": [0, 0, 0], "age": 68, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien mengaku jarang minum obat sesuai jadwal, anak-anaknya merantau semua, respon lambat.", "labels": [1, 1, 1], "age": 64, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg diantar anak, kondisi umum baik.", "labels": [0, 0, 0], "age": 69, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dianter kader, perlu penjelasan diulang beberapa kali.", "labels": [0, 0, 1], "age": 79, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien obat di rumah sering tersisa banyak, pasien datang sebatang kara.", "labels": [1, 1, 0], "age": 83, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien ngaku obat srg sisa krn lupa, dtg dgn suami/istri, perlu penjelasan diulang beberapa kali.", "labels": [1, 0, 1], "age": 55, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa aturan pke obat, tdk ada klg yg dampingi.", "labels": [1, 1, 0], "age": 74, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien mengaku jarang minum obat sesuai jadwal, pasien dtg sdr.", "labels": [1, 1, 0], "age": 64, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg dngn cucu, kooperatif dan mengingat riwayat pengobatan.", "labels": [0, 0, 0], "age": 58, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien sering terlewat jadwal minum obat malam, didampingi klg, kurang fokus.", "labels": [1, 0, 1], "age": 73, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, dtg diantar anak.", "labels": [1, 0, 0], "age": 76, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg tdk diantar klg, perlu waktu ekstra untuk merespon pertanyaan.", "labels": [1, 1, 1], "age": 65, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien suami ikut mendampingi saat periksa, kooperatif dan mengingat riwayat pengobatan.", "labels": [0, 0, 0], "age": 60, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dianter kader, tdk ada keluhan sosial.", "labels": [0, 0, 0], "age": 59, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien datang sebatang kara, sering meminta perawat mengulang perkataan.", "labels": [1, 1, 1], "age": 92, "came_alone": true, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, didampingi klg, minta diulang trs penjelasannya.", "labels": [1, 0, 1], "age": 92, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, didampingi klg, minta diulang trs penjelasannya.", "labels": [1, 0, 1], "age": 85, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien datang bersama pasangan, komunikasi lancar.", "labels": [0, 0, 0], "age": 68, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien anak-anaknya merantau semua, respon lambat.", "labels": [0, 1, 1], "age": 75, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg tdk diantar klg, komunikasi krg lancar krn pendengaran.", "labels": [0, 1, 1], "age": 88, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa aturan pke obat, suami ikut mendampingi saat periksa, pasien tampak bingung dengan penjelasan.", "labels": [1, 0, 1], "age": 55, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien sering terlewat jadwal minum obat malam, mengaku keluarga sedang sibuk bekerja, komunikasi krg lancar krn pendengaran.", "labels": [1, 1, 1], "age": 65, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, pasien datang sebatang kara, pasien tampak bingung dengan penjelasan.", "labels": [1, 1, 1], "age": 85, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien obat yg kmarin sisa byk, didampingi pengasuh.", "labels": [1, 0, 0], "age": 88, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien kdg lupa minum obat, tnpa klg.", "labels": [1, 1, 0], "age": 68, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien suami ikut mendampingi saat periksa, minta diulang trs penjelasannya.", "labels": [0, 0, 1], "age": 64, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien diantar oleh tetangga, merespon agak lambat saat ditanya.", "labels": [0, 0, 1], "age": 76, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien sering keliru waktu minum obat, didampingi oleh kader puskesmas, tampak pikun ringan.", "labels": [1, 0, 1], "age": 88, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien obat yg kmarin sisa byk, diantar oleh tetangga.", "labels": [1, 0, 0], "age": 57, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg tdk diantar klg, pendengaran (-) harus diulang2.", "labels": [0, 1, 1], "age": 88, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ingat aturan pakai obat, tinggal sendiri jadi periksa sendiri, kdg ga nyambung klo ditanya.", "labels": [1, 1, 1], "age": 91, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien lupa bawa buku kontrol, mengaku keluarga sedang sibuk bekerja, pasien agak budeg.", "labels": [1, 1, 1], "age": 81, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien lupa aturan pke obat, dianter kader.", "labels": [1, 0, 0], "age": 68, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien bingung saat ditanya obat yang diminum, dtg sendiri naik ojek.", "labels": [1, 1, 0], "age": 58, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, dtg tnpa pendamping.", "labels": [1, 1, 0], "age": 82, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien datang jalan kaki sendirian, tampak pikun ringan.", "labels": [0, 1, 1], "age": 83, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien obat di rumah sering tersisa banyak, datang didampingi anak.", "labels": [1, 0, 0], "age": 87, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien dianter kader, tanya jawab kooperatif.", "labels": [0, 0, 0], "age": 60, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa bawa buku kontrol, tinggal sendiri jadi periksa sendiri, sedikit kesulitan memahami instruksi.", "labels": [1, 1, 1], "age": 91, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg bsama klg, bisa jwb pertanyaan dgn baik.", "labels": [0, 0, 0], "age": 87, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg bsama klg, kondisi umum baik.", "labels": [0, 0, 0], "age": 85, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien dtg sdr, minta diulang trs penjelasannya.", "labels": [0, 1, 1], "age": 76, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak hafal nama obat yang sedang dikonsumsi, tidak ada yang mengantar dari rumah.", "labels": [1, 1, 0], "age": 67, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien obat yg kmarin sisa byk, dtg sendiri naik ojek.", "labels": [1, 1, 0], "age": 77, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien srg ketuker minum obatnya, diantar oleh tetangga, loading agak lama.", "labels": [1, 0, 1], "age": 66, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg bsama klg, CM, respon baik.", "labels": [1, 0, 0], "age": 85, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien sering keliru waktu minum obat, dtg sendiri, kurang nyambung saat diajak bicara.", "labels": [1, 1, 1], "age": 84, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien mengaku minum obat hanya kalau terasa sakit saja, didampingi oleh kader puskesmas.", "labels": [1, 0, 0], "age": 66, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg tnpa pendamping, pasien tampak bingung dengan penjelasan.", "labels": [0, 1, 1], "age": 86, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, tidak ada yang mengantar dari rumah, pasien agak budeg.", "labels": [1, 1, 1], "age": 91, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien berangkat sendiri naik angkutan umum, pendengaran kurang jelas, perlu bicara keras.", "labels": [0, 1, 1], "age": 67, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien srg ketuker minum obatnya, datang bersama pasangan, pendengaran (-) harus diulang2.", "labels": [1, 0, 1], "age": 88, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg tdk diantar klg, sedikit kesulitan memahami instruksi.", "labels": [0, 1, 1], "age": 76, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg dngn cucu, tampak ada penurunan daya ingat ringan.", "labels": [0, 0, 1], "age": 77, "came_alone": false, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien tidak ada keluarga yang menemani hari ini, tampak ada penurunan daya ingat ringan.", "labels": [0, 1, 1], "age": 77, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien didampingi suami, perlu penjelasan diulang beberapa kali.", "labels": [1, 0, 1], "age": 84, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, tnpa klg.", "labels": [1, 1, 0], "age": 60, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien lupa kapan terakhir kali periksa ke puskesmas, tidak ada keluarga yang menemani hari ini, pasien agak budeg.", "labels": [1, 1, 1], "age": 81, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien pasien srg lupa jadwal mnm obat, tdk ada klg yg dampingi.", "labels": [1, 1, 0], "age": 61, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg tnpa pendamping, sering meminta perawat mengulang perkataan.", "labels": [0, 1, 1], "age": 60, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien dtg dngn cucu, pendengaran (-) harus diulang2.", "labels": [0, 0, 1], "age": 75, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien dtg sdr, kurang fokus.", "labels": [0, 1, 1], "age": 89, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg tdk diantar klg, pendengaran kurang jelas, perlu bicara keras.", "labels": [1, 1, 1], "age": 89, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien pasien tidak tahu obat warna apa yang diminum pagi, dtg sendiri naik ojek.", "labels": [1, 1, 0], "age": 74, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien datang sendiri ke Puskesmas.", "labels": [0, 1, 0], "age": 89, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien ga inget nama obatnya, diantar kerabat.", "labels": [1, 0, 0], "age": 73, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien tidak ada yang mengantar dari rumah, loading agak lama.", "labels": [0, 1, 1], "age": 80, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien suami ikut mendampingi saat periksa, dapat menjelaskan keluhan dengan runut.", "labels": [0, 0, 0], "age": 70, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien pasien tidak tahu obat warna apa yang diminum pagi, datang bersama menantu.", "labels": [1, 0, 0], "age": 89, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, dtg sndirian, sedikit kesulitan memahami instruksi.", "labels": [1, 1, 1], "age": 83, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien bingung saat ditanya obat yang diminum, datang sendiri ke Puskesmas.", "labels": [1, 1, 0], "age": 73, "came_alone": true, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien dtg tnpa pendamping, komunikasi krg lancar krn pendengaran.", "labels": [0, 1, 1], "age": 76, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien datang jalan kaki sendirian, sedikit kesulitan memahami instruksi.", "labels": [0, 1, 1], "age": 70, "came_alone": true, "late_control_history": false, "lives_alone": true}
+{"text": "Pasien didampingi oleh kader puskesmas, komunikasi lancar.", "labels": [1, 0, 0], "age": 88, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien lupa jadwal kontrol sebelumnya, datang bersama anak perempuan.", "labels": [1, 0, 0], "age": 90, "came_alone": false, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien sering keliru waktu minum obat, dtg dgn suami/istri.", "labels": [1, 0, 0], "age": 70, "came_alone": false, "late_control_history": true, "lives_alone": true}
+{"text": "Pasien diantar oleh tetangga, komunikasi kooperatif.", "labels": [0, 0, 0], "age": 55, "came_alone": false, "late_control_history": false, "lives_alone": false}
+{"text": "Pasien sering kelewatan jam minum obat, tidak ada yang mengantar dari rumah.", "labels": [1, 1, 0], "age": 58, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien tdk ingat dosis obat, dtg sndirian, pendengaran (-) harus diulang2.", "labels": [1, 1, 1], "age": 79, "came_alone": true, "late_control_history": true, "lives_alone": false}
+{"text": "Pasien dtg sndirian, bicara agak pelan dan sulit mendengar.", "labels": [0, 1, 1], "age": 90, "came_alone": true, "late_control_history": false, "lives_alone": false}

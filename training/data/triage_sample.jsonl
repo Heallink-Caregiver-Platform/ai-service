@@ -1,0 +1,16 @@
+{"text": "Pasien datang sendiri, mengaku sering lupa minum obat dan lupa jadwal kontrol sebelumnya.", "labels": [1, 1, 0]}
+{"text": "Pasien datang didampingi anak, kondisi umum baik, komunikasi lancar.", "labels": [0, 0, 0]}
+{"text": "Pasien lansia usia 78 tahun, datang sendiri, bicara agak pelan dan sulit mendengar.", "labels": [0, 1, 1]}
+{"text": "Pasien rutin kontrol, tidak ada keluhan mengingat obat, datang bersama istri.", "labels": [0, 0, 0]}
+{"text": "Pasien mengaku bingung dengan aturan minum obat sebelumnya, datang tanpa pendamping.", "labels": [1, 1, 0]}
+{"text": "Pasien didampingi anak, namun tampak bingung saat ditanya jadwal kontrol terakhir.", "labels": [1, 0, 0]}
+{"text": "Pasien tinggal sendiri di rumah, datang sendiri ke Puskesmas, tampak kesulitan menjawab pertanyaan.", "labels": [0, 1, 1]}
+{"text": "Pasien kooperatif, ingat semua riwayat obat, datang bersama menantu.", "labels": [0, 0, 0]}
+{"text": "Lansia 82 tahun datang sendiri, riwayat dua kali terlambat kontrol sebelumnya.", "labels": [1, 1, 1]}
+{"text": "Pasien datang bersama cucu, komunikasi lancar, tidak ada catatan khusus.", "labels": [0, 0, 0]}
+{"text": "Pasien mengaku baru pertama kali kontrol, tidak paham penjelasan sebelumnya, datang sendiri.", "labels": [1, 1, 0]}
+{"text": "Pasien didampingi penuh oleh anak yang merawat sehari-hari di rumah.", "labels": [0, 0, 0]}
+{"text": "Pasien lansia bicara pelan, agak sulit fokus, datang diantar tetangga saja.", "labels": [0, 1, 1]}
+{"text": "Pasien ingat jelas jadwal kontrol dan aturan obat, datang bersama pasangan.", "labels": [0, 0, 0]}
+{"text": "Pasien mengaku sering lupa nama obat, tinggal sendiri, datang tanpa pendamping.", "labels": [1, 1, 1]}
+{"text": "Pasien tampak sehat, komunikasi normal, datang bersama anak yang tinggal serumah.", "labels": [0, 0, 0]}
